@@ -1,1 +1,8 @@
 Welcome to the onYOURway wiki!
+
+A documentation for contributors will continuously extended here.
+
+##Content (so far)
+* Getting Started
+** [How-the-source-is-organized](How the source is organized)
+** [The-Collaborators-Toolkit](The Collaborators Toolkit)
