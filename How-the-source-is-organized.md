@@ -17,4 +17,4 @@ All the application logic and UI are implemented client side and can be found in
 The only file the client needs which is not in the app folder is index.html which is kind of the bootstrapper for the SPA (Single Page Application). But if you can, don't modify index.html directly as the project generates it from the Home-view using the ASP.NET MVC framework.
 
 ### Starter Kit
-As the repo is missing some sensitive files there is a [Contributors Toolkit](The-Contrubutors-Toolkit).
+As the repo is missing some sensitive files there is a [Contributors Toolkit](The-Contributors-Toolkit).
