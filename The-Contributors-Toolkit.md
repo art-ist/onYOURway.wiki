@@ -1,4 +1,4 @@
-As the repo is missing some sensitive files there is a Contrubutors Toolkit wich contains these files. Just
+As the repo is missing some sensitive files there is a Contributors Toolkit wich contains these files. Just
 * extract the zip, 
 * configure these files as nessesary 
 * and copy the whole folder to the root of the solution thus integrating all files in their correct position.
