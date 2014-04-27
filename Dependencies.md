@@ -31,8 +31,9 @@ To give you an overview about the software dependencies and the required skills 
 ## The service layer 
 **(TSQL/C#)**
 The service layer is built on 
-* Microsoft SQL Server 2008 Express Edition (or higher) - SQL Database with XML and geography capabilities
+* [Microsoft SQL Server](http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/default.aspx) 2008 Express Edition (or higher) - SQL Database with XML and geography capabilities
 * [Entity Framework 6](https://entityframework.codeplex.com/) - object-relational mapper
 * [ASP.NET Web API 2](http://www.asp.net/vnext/overview/aspnet-web-api) - JSON Web API framework
+* [Breeze](http://www.breezejs.com/) - Breeze server component extending Web API for breeze.js
 
-Except of the SQL Server these components even though provided by Microsoft are open source as well as all client libraries. Finally the ASP.NET Web API is a pure JSON based API so the service layer could be easily replaced by a different implementation.
+Except of SQL Server the server components, even though provided by Microsoft, are open source as well as all client library dependencies. And the ASP.NET Web API is a pure JSON based API so the service layer could be easily replaced by a different implementation.
