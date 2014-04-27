@@ -8,3 +8,5 @@ A documentation for contributors will continuously extended here.
  + [The-Collaborators-Toolkit](The Collaborators Toolkit)
  + [Libraries and dependencies](Dependencies)
  + Skills required, how to gain (coming soon)...
+* Next steps
+ + [See what's on the schedule](issues?state=open)
