@@ -9,4 +9,4 @@ A documentation for contributors will continuously extended here.
  + [Libraries and dependencies](Dependencies)
  + Skills required, how to gain (coming soon)...
 * Next steps
- + [See what's on the schedule](issues?state=open)
+ + [See what's on the schedule](../issues?state=open)
