@@ -24,7 +24,7 @@ To give you an overview about the software dependencies and the required skills 
 * [opening_hours.js](https://github.com/ypid/opening_hours.js) - Parse (OSM compliant opening_hours)[http://wiki.openstreetmap.org/wiki/Key:opening_hours]
 
 ## The entire **onYOURway** web app 
-**(still JavaScript/HTML/CSS only)**
+**(still pure JavaScript/HTML/CSS)**
 * (all extended map feature dependencies)
 * [Durandal](http://durandaljs.com/) - Single Page Application (SPA) framework supporting the MVVM pattern
 
