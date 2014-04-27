@@ -6,3 +6,5 @@ A documentation for contributors will continuously extended here.
 * Getting Started
  + [How-the-source-is-organized](How the source is organized)
  + [The-Collaborators-Toolkit](The Collaborators Toolkit)
+ + [Libraries and dependencies](Dependencies)
+ + Skills required, how to gain (coming soon)...
