@@ -1,6 +1,6 @@
-Welcome to the onYOURway wiki!
+Welcome to the onYOURway developers wiki!
 
-A documentation for contributors will continuously extended here.
+A documentation for contributors will continuously be extended here.
 
 ###Content (so far)
 * Getting Started
