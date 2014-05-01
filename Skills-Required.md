@@ -1,4 +1,3 @@
-# Skills required, how to gain
 First I need to mention that there are different skillsets required depending on how you want to contribute to the **onYOURway** framework. You don't need to know everything ;-)
 ## The App
 The **onYOURway** Web-App is purely written in HTML, JavaScript and CSS using a couple off JavaScript libraries and a CSS framework (see [Dependencies](Dependencies)).
