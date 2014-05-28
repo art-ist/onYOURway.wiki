@@ -9,4 +9,4 @@ Assuming you know your way about HTML, CSS and JavaScript, a good way to start i
 * and have a [glimpse into **jQuery**](http://learn.jquery.com/using-jquery-core/faq/)
 
 ### The Service
-The **onYOURway** server is written in C# and TSQL. You will require some understanding of Entity Framework and LINQ to develop on the **onYOURway** server. But if you are not on that track, you can simlpy use our live server and soleley concentrate on the client.
+The **onYOURway** server is written in C# and TSQL. You will also require some understanding of Entity Framework and LINQ to develop on the **onYOURway** server. But if you are not on that track, you can simlpy use our live server and soleley concentrate on the client.
