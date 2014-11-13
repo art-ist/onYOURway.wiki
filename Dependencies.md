@@ -46,4 +46,4 @@ We are currently testing to run the service layer using [Mono](http://www.mono-p
 
 We plan to add support for at least one alternative database system. Propably PrstgreSQL+PostGIS or MySQL/MariaDB. If you want this: Your help would be apreciated.
 
-Except of the SQL Server database the server components, even though some are provided by Microsoft, are open source as well as all client library dependencies. And the service API is a pure JSON based API so the service layer could be easily replaced by a different implementation.
+Except of the SQL Server database the server components, even though some are provided by Microsoft, are open source (see [Github repos for Microsoft components](https://github.com/Microsoft/dotnet)) as well as all client library dependencies. And the service API is a pure JSON based API so the service layer could be easily replaced by a different implementation.
