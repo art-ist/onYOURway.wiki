@@ -8,6 +8,7 @@ A documentation for contributors will continuously be extended here.
  + [The Collaborators Toolkit](The-Contributors-Toolkit)
  + [Libraries and dependencies](Dependencies)
  + [Skills required, how to gain](Skills Required)
+ + [Tools required](Tools)
  + [How to deploy](Deployment)
 * Roadmap
  + [See what's on the schedule](../issues?state=open)
