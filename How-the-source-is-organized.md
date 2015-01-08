@@ -15,6 +15,10 @@ The contains two Visual Studio 2013 Projects and a package folder with serversid
 All the application logic and UI are implemented client side and can be found in the App folder.
 #### index.html
 The only file the client needs which is not in the app folder is index.html which is kind of the bootstrapper for the SPA (Single Page Application). A customized version for different Websites like _index.vonMorgen.html_ can be used. The main difference between those files is they are loading different schemes.
+####Content
+Additional static content and resources may go here. There is one subfolder fr every hoster or region.
+####Tests
+The client app and server API are tested with qUnit based tests. (Feel free to help increasing the code coverage)
 
 ### Starter Kit
 As the repo is missing some sensitive files there is a [Contributors Toolkit](The-Contributors-Toolkit).
