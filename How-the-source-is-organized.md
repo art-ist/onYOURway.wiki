@@ -27,7 +27,7 @@ The client app and server API are tested with qUnit based tests. (Feel free to h
 ###onYOURway.Server.Net - Server for ASP.NET
 WebAPI server based on ASP.NET MVC and the Entity Framework. It is tested on the .Net Framework for Windows and we are currently testing an installation on Mono.
 
-As ASP.NET and the Entity Framework are Open Sourced we're currently investiagting to support PostGreSQL (maybe besides SQL Server) to allow a fully Open Source server stack. 
+As ASP.NET and the Entity Framework are Open Sourced we're currently investiagting to support PostgreSQL (maybe besides SQL Server) to allow a fully Open Source server stack. 
 
 ###onYOURway.Server.Rails - comming soon?
 Further more we are investigating a complient server implementation based on Ruby on Rails.
