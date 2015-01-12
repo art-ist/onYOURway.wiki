@@ -2,15 +2,19 @@ The contains two Visual Studio 2013 Projects and a package folder with serversid
 
 ### The Solution Root
 #### Projects
-* onYOURway.Client.WebApp - the client web app contains the web UI and most of the application logic. The server just provides the data.
-* onYOURway.Server.Net - this is the ASP.NET based server (alternative implemnetations may follow)
-* onYOURway.Server.Net.Tests - test project for unit tests for the server application logic (the api tests are found in the client project)
+* **onYOURway.Client.WebApp** - the client web app contains the web UI and most of the application logic. The server just provides the data.
+* **onYOURway.Server.Net** - this is the ASP.NET based server (alternative implemnetations may follow)
+* ~~onYOURway.Server.Net.Tests - test project for unit tests for the server application logic (the api tests are found in the client project)~~ 
+Removed the Visual Studio-based unit tests for some reasons:
+ * they are not supported in MonoDevelop or other IDEs
+ * they would have to be rewritten in case of a technology change on the server side or on adding multiple servers
+ * as the server only provides an API, server agnostic and client side unit tests are the appropriate solution (see further down)
 * packages - NuGet package folder containing serverside dependencies
 #### Additional Files
 * .gitignore - the .gitignore is configured to ignore Visual Studio working files as well as files containing sensitive information like connection strings and app keys.
-* onYOURway.sln - The Visual Studio solution file.
+* onYOURway.sln - The Visual Studio solution file, witch works perfectly fine in MonoDevelop as well.
 
-### onYOURway - Client WebApp
+### onYOURway.Client.WebApp - Client WebApp
 #### App
 All the application logic and UI are implemented client side and can be found in the App folder.
 #### index.html
@@ -19,6 +23,14 @@ The only file the client needs which is not in the app folder is index.html whic
 Additional static content and resources may go here. There is one subfolder fr every hoster or region.
 ####Tests
 The client app and server API are tested with qUnit based tests. (Feel free to help increasing the code coverage)
+
+###onYOURway.Server.Net - Server for ASP.NET
+WebAPI server based on ASP.NET MVC and the Entity Framework. It is tested on the .Net Framework for Windows and we are currently testing an installation on Mono.
+
+As ASP.NET and the Entity Framework are Open Sourced we're currently investiagting to support PostGreSQL (maybe besides SQL Server) to allow a fully Open Source server stack. 
+
+###onYOURway.Server.Rails - comming soon?
+Further more we are investigating a complient server implementation based on Ruby on Rails.
 
 ### Starter Kit
 As the repo is missing some sensitive files there is a [Contributors Toolkit](The-Contributors-Toolkit).
