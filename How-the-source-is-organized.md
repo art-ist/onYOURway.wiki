@@ -30,7 +30,7 @@ WebAPI server based on ASP.NET MVC and the Entity Framework. It is tested on the
 As ASP.NET and the Entity Framework are Open Sourced we're currently investiagting to support PostgreSQL (maybe besides SQL Server) to allow a fully Open Source server stack. 
 
 ###onYOURway.Server.Rails - comming soon?
-Further more we are investigating a complient server implementation based on Ruby on Rails.
+~~Further more we are investigating a complient server implementation based on Ruby on Rails.~~ Doesen't look like this one's currently active.
 
 ### Starter Kit
 As the repo is missing some sensitive files there is a [Contributors Toolkit](The-Contributors-Toolkit).
