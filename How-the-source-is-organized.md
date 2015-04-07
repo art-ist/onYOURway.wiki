@@ -8,8 +8,8 @@ The contains two projects folders (and a package folder for server dependencies 
 Removed the Visual Studio-based unit tests for some reasons:
  * they are not supported in MonoDevelop or other IDEs
  * they would have to be rewritten in case of a technology change on the server side or on adding multiple servers
- * as the server only provides an API, server agnostic and client side unit tests are the appropriate solution (see further down)
-* packages - NuGet package folder containing serverside dependencies this folder is only of relevance for onYOURway.Server.Net.
+ * as the server only provides an API, server agnostic and client side integration tests are the appropriate solution (see further down)
+* packages - NuGet package folder containing serverside dependencies this folder is only of relevance for onYOURway.Server.Net. (Actually I'd like to get it out of the repo as e.g. VS or MonoDevelop can donload them as required. Help apreciated!)
 #### Additional Files
 * .gitignore - the .gitignore is configured to ignore Visual Studio working files as well as files containing sensitive information like connection strings and app keys.
 * onYOURway.sln - The Visual Studio solution file, witch works perfectly fine in MonoDevelop as well.
